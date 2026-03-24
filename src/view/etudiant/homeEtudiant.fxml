@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            stylesheets="/resources/css/dashboard.css"
+            prefWidth="900" prefHeight="600">
+
+    <VBox spacing="20" alignment="TOP_CENTER" AnchorPane.topAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20">
+
+        <!-- TITRE -->
+        <Label text="Tableau de bord étudiant" styleClass="dashboard-title"/>
+
+        <!-- CARDS -->
+        <HBox spacing="20" alignment="CENTER">
+
+            <VBox styleClass="dashboard-card" alignment="CENTER">
+                <Label text="Sujets créés" styleClass="card-title"/>
+                <Label fx:id="lblSujetsCrees" styleClass="card-value"/>
+            </VBox>
+
+            <VBox styleClass="dashboard-card" alignment="CENTER">
+                <Label text="Sujets publiés" styleClass="card-title"/>
+                <Label fx:id="lblSujetsPublies" styleClass="card-value"/>
+            </VBox>
+
+            <VBox styleClass="dashboard-card" alignment="CENTER">
+                <Label text="Projets actifs" styleClass="card-title"/>
+                <Label fx:id="lblProjetsActifs" styleClass="card-value"/>
+            </VBox>
+
+        </HBox>
+
+        <!-- DERNIERS SUJETS -->
+        <VBox spacing="10" styleClass="section-box">
+            <Label text="Derniers sujets créés" styleClass="section-title"/>
+
+            <TableView fx:id="tableRecentSujets" prefHeight="250">
+                <columns>
+                    <TableColumn fx:id="colTitre" text="Titre" prefWidth="250"/>
+                    <TableColumn fx:id="colMatiere" text="Matière" prefWidth="180"/>
+                    <TableColumn fx:id="colStatut" text="Statut" prefWidth="100"/>
+                </columns>
+            </TableView>
+        </VBox>
+
+    </VBox>
+</AnchorPane>

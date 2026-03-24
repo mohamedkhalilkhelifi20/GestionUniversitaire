@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.sujet.SujetFormController"
+      spacing="15">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label fx:id="lblTitle" style="-fx-font-size:20; -fx-font-weight:bold"/>
+
+    <VBox spacing="8">
+        <Label text="Matière"/>
+        <ComboBox fx:id="cbMatiere" prefWidth="300"/>
+    </VBox>
+
+    <VBox spacing="8">
+        <Label text="Titre"/>
+        <TextField fx:id="txtTitre"/>
+    </VBox>
+
+    <VBox spacing="8">
+        <Label text="Description"/>
+        <TextArea fx:id="txtDescription" prefRowCount="5"/>
+    </VBox>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Annuler" onAction="#onCancel"/>
+        <Button fx:id="btnSave" text="Enregistrer" onAction="#onSave"/>
+    </HBox>
+
+</VBox>

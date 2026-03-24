@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.profile.ProfileController"
+      spacing="20"
+      alignment="TOP_CENTER"
+      stylesheets="/resources/css/profile.css">
+
+    <padding>
+        <Insets top="30" left="30" right="30" bottom="30"/>
+    </padding>
+
+    <!-- HEADER -->
+    <HBox alignment="CENTER_LEFT" spacing="15" styleClass="profile-header">
+        <Label text="👤 Mon Profil" styleClass="profile-title"/>
+        <Pane HBox.hgrow="ALWAYS"/>
+        <Button fx:id="btnEdit" text="✏ Modifier" styleClass="btn-edit" onAction="#onEdit"/>
+    </HBox>
+
+    <!-- CARD -->
+    <VBox spacing="15" styleClass="profile-card">
+
+        <GridPane hgap="15" vgap="15">
+
+            <Label text="Nom"/>
+            <TextField fx:id="tfNom" GridPane.columnIndex="1"/>
+
+            <Label text="Prénom" GridPane.rowIndex="1"/>
+            <TextField fx:id="tfPrenom" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+            <Label text="Email" GridPane.rowIndex="2"/>
+            <TextField fx:id="tfEmail" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+            <Label text="Rôle" GridPane.rowIndex="3"/>
+            <Label fx:id="lblRole" GridPane.columnIndex="1" GridPane.rowIndex="3"
+                   styleClass="badge"/>
+
+            <Label text="Compte actif" GridPane.rowIndex="4"/>
+            <CheckBox fx:id="chkActif" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+
+        </GridPane>
+
+        <!-- ACTIONS -->
+        <HBox spacing="15" alignment="CENTER_RIGHT">
+            <Button fx:id="btnCancel" text="Annuler" styleClass="btn-cancel" onAction="#onCancel"/>
+            <Button fx:id="btnSave" text="💾 Enregistrer" styleClass="btn-save" onAction="#onSave"/>
+
+        </HBox>
+
+    </VBox>
+
+</VBox>

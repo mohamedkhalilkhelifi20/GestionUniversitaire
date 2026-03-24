@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.etudiant.MenuEtudiantController"
+      stylesheets="/resources/css/menu.css"
+      styleClass="side-menu"
+      maxHeight="Infinity"
+      prefWidth="240"
+      spacing="15">
+
+    <padding>
+        <Insets top="25" left="15" right="15" bottom="20"/>
+    </padding>
+
+    <Label text="Espace Étudiant" styleClass="menu-title"/>
+
+    <Button fx:id="btnDashboard" text="📊 Tableau de bord" styleClass="menu-btn"/>
+    <Button fx:id="btnSujets" text="📚 Mes sujets" styleClass="menu-btn" onAction="#onActionIdSujets"/>
+    <Button fx:id="btnProjets"    text="📝 Mes projets"     styleClass="menu-btn"/>
+    <Button fx:id="btnProfil"     text="👤 Profil"          styleClass="menu-btn"/>
+
+    <Pane VBox.vgrow="ALWAYS"/>
+
+    <Button fx:id="btnLogout" text="⏻ Déconnexion" styleClass="logout-btn"/>
+
+</VBox>

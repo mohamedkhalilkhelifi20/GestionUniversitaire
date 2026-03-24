@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.etudiant.DashboardEtudiantController"
+            prefWidth="1200" prefHeight="700">
+
+    <!-- Ici : simple VBox vide. Le menu sera chargé en Java -->
+    <left>
+        <VBox fx:id="menuContainer" prefWidth="240"/>
+    </left>
+
+    <center>
+        <StackPane fx:id="contentArea"/>
+    </center>
+
+</BorderPane>

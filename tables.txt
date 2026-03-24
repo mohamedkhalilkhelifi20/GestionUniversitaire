@@ -1,0 +1,169 @@
+USERS
+- id
+- nom
+- prenom
+- email
+- password_hash
+- role (ETUDIANT, ENSEIGNANT, ADMIN)
+- actif
+- date_creation
+
+
+ETUDIANTS
+- id
+- user_id
+- matricule
+- niveau
+- filiere
+
+
+ENSEIGNANTS
+- id
+- user_id
+- grade
+- specialite
+
+
+MATIERES
+- id
+- nom
+- enseignant_id
+-// mode_projet (PROF_ONLY / ETUD_ONLY / MIXED)
+- type_projet (INDIVIDUEL / GROUPE/ MIXED)
+- evaluation (EXAMEN / PROJET / PROJET_SOUTENANCE / MIXTE)
+
+
+SUJETS
+- id
+- matiere_id
+- titre
+- description
+- origine (ENSEIGNANT / ETUDIANT)
+- createur_id
+- statut (BROUILLON / PUBLIE / REFUSE)
+- date_creation
+
+
+PROJETS
+- id
+- matiere_id
+- sujet_id
+- encadrant_id
+- titre
+- description
+- type_projet (INDIVIDUEL / GROUPE)
+- statut (EN_COURS / SOUTENANCE / TERMINE / ANNULE)
+- progression_globale
+- date_debut
+- date_fin_prevue
+- date_fin_reelle
+
+
+EQUIPE
+- id
+- projet_id
+- nom_equipe
+- taille_min
+- taille_max
+
+
+EQUIPE_MEMBRE
+- equipe_id
+- etudiant_id
+- role (CHEF, MEMBRE)
+
+
+TACHES
+- id
+- projet_id
+- titre
+- description
+- assigne_a
+- statut
+- date_debut
+- date_fin_prevue
+- date_fin_reelle
+- progression
+
+
+SOUTENANCES
+- id
+- projet_id
+- date
+- salle
+- statut (PLANIFIEE / REALISEE / ANNULEE)
+
+
+JURY_MEMBRE
+- id
+- soutenance_id
+- enseignant_id
+- role (PRESIDENT / EXAMINATEUR)
+
+
+NOTE
+- id
+- projet_id
+- enseignant_id
+-equipe_id
+- critere
+- note
+- commentaire
+
+
+package main.java.model.enums;
+
+public enum RoleUser {
+    ETUDIANT, ENSEIGNANT, ADMIN
+}
+
+public enum ModeProjet {
+    PROF_ONLY, ETUD_ONLY, MIXED
+}
+
+public enum TypeProjet {
+    INDIVIDUEL, GROUPE
+}
+
+public enum Evaluation {
+    EXAMEN, PROJET, PROJET_SOUTENANCE, MIXTE
+}
+
+public enum OrigineSujet {
+    ENSEIGNANT, ETUDIANT
+}
+
+public enum StatutSujet {
+    BROUILLON, PUBLIE, REFUSE
+}
+
+public enum StatutProjet {
+    EN_COURS, SOUTENANCE, TERMINE, ANNULE
+}
+
+public enum StatutSoutenance {
+    PLANIFIEE, REALISEE, ANNULEE
+}
+
+public enum RoleJury {
+    PRESIDENT, EXAMINATEUR
+}
+
+public enum Filiere {
+    INFORMATIQUE,
+    GENIE_LOGICIEL,
+    RESEAUX,
+    DS,
+    BI,
+    SECURITE
+}
+
+public enum Niveau {
+    L1, L2, L3,
+    PREPA1, PREPA2,
+    M1, M2,
+    G1,G2,G3
+}
+
+
+

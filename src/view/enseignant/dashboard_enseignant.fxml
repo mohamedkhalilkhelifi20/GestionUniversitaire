@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.enseignant.DashboardEnseignantController"
+            prefWidth="1200" prefHeight="680"
+            stylesheets="/resources/css/menu.css">
+
+
+    <left>
+
+        <fx:include source="menu.fxml" fx:id="menuContainer"/>
+    </left>
+    <center>
+        <StackPane fx:id="contentArea"
+                   style="-fx-background-color:#ecf0f1;">
+        </StackPane>
+    </center>
+
+</BorderPane>

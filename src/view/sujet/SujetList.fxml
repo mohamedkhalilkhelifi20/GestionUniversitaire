@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.sujet.SujetListController"
+            prefWidth="900" prefHeight="600">
+
+    <!-- HEADER -->
+    <top>
+        <HBox spacing="10" style="-fx-background-color:#2c3e50;" alignment="CENTER_LEFT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <Label fx:id="lblTitre" text="Liste des sujets"
+                   style="-fx-text-fill:white; -fx-font-size:20; -fx-font-weight:bold;"/>
+
+            <Pane HBox.hgrow="ALWAYS"/>
+
+            <Button fx:id="btnAdd" text="Créer un sujet"
+                    style="-fx-background-color:#27ae60; -fx-text-fill:white;
+                           -fx-padding:8 15; -fx-font-weight:bold;"/>
+        </HBox>
+    </top>
+
+    <!-- FILTRES (ENSEIGNANT SEULEMENT) -->
+    <!-- FILTRES (ENSEIGNANT SEULEMENT) -->
+    <HBox fx:id="filterBox" spacing="15" BorderPane.alignment="CENTER"
+          style="-fx-background-color:#ecf0f1;">
+
+        <padding>
+            <Insets top="10" right="10" bottom="10" left="10"/>
+        </padding>
+
+        <VBox>
+            <Label text="Filière"/>
+            <ComboBox fx:id="filterFiliere" prefWidth="150"/>
+        </VBox>
+
+        <VBox>
+            <Label text="Niveau"/>
+            <ComboBox fx:id="filterNiveau" prefWidth="150"/>
+        </VBox>
+
+        <VBox>
+            <Label text="Matière"/>
+            <ComboBox fx:id="filterMatiere" prefWidth="180"/>
+        </VBox>
+
+    </HBox>
+
+
+    <!-- TABLE -->
+    <center>
+        <TableView fx:id="tableSujet" prefWidth="850">
+
+            <columns>
+
+                <TableColumn fx:id="colTitre" text="Titre" prefWidth="200"/>
+                <TableColumn fx:id="colMatiere" text="Matière" prefWidth="150"/>
+                <TableColumn fx:id="colOrigine" text="Origine" prefWidth="100"/>
+                <TableColumn fx:id="colStatut" text="Statut" prefWidth="100"/>
+
+                <TableColumn fx:id="colEdit" text="Modifier" prefWidth="80"/>
+                <TableColumn fx:id="colDelete" text="Supprimer" prefWidth="90"/>
+                <TableColumn fx:id="colAccept" text="Accepter" prefWidth="90"/>
+                <TableColumn fx:id="colRefuse" text="Refuser" prefWidth="90"/>
+
+            </columns>
+
+        </TableView>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,50 @@
+.root {
+    -fx-background-color: #f5f6fa;
+    -fx-font-family: "Segoe UI";
+}
+
+.profile-header {
+    -fx-padding: 10;
+}
+
+.profile-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.profile-card {
+    -fx-background-color: white;
+    -fx-padding: 25;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 4);
+}
+
+.text-field:disabled {
+    -fx-opacity: 0.9;
+}
+
+.badge {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-padding: 5 12;
+    -fx-background-radius: 15;
+    -fx-font-weight: bold;
+}
+
+.btn-edit {
+    -fx-background-color: transparent;
+    -fx-border-color: #2980b9;
+    -fx-text-fill: #2980b9;
+    -fx-border-radius: 6;
+}
+
+.btn-save {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-cancel {
+    -fx-background-color: #bdc3c7;
+}

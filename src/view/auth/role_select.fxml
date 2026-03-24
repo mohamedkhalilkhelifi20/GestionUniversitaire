@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.auth.RoleSelectController"
+            prefWidth="600" prefHeight="400"
+            style="-fx-background-color: #f2f4f8;">
+
+    <VBox spacing="25" alignment="CENTER" layoutX="150" layoutY="30">
+
+        <Label text="Créer un Compte"
+               style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #34495E;" />
+
+        <Label text="Choisissez votre rôle"
+               style="-fx-font-size: 16px; -fx-text-fill: #7f8c8d;" />
+
+        <HBox spacing="30" alignment="CENTER">
+
+            <VBox spacing="10" alignment="CENTER"
+                  style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 12;">
+                <Label text="Étudiant"
+                       style="-fx-font-size: 22px; -fx-text-fill: #2c3e50;" />
+                <Button fx:id="btnEtudiant"
+                        text="S'inscrire"
+                        style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-background-radius: 8;" />
+            </VBox>
+
+            <VBox spacing="10" alignment="CENTER"
+                  style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 12;">
+                <Label text="Enseignant"
+                       style="-fx-font-size: 22px; -fx-text-fill: #2c3e50;" />
+                <Button fx:id="btnEnseignant"
+                        text="S'inscrire"
+                        style="-fx-background-color: #9b59b6; -fx-text-fill: white; -fx-background-radius: 8;" />
+            </VBox>
+
+        </HBox>
+
+        <Button text="Déjà un compte ? Se connecter"
+                fx:id="btnLogin"
+                style="-fx-background-color: transparent; -fx-text-fill: #2980b9; -fx-font-size: 14px;" />
+
+    </VBox>
+
+</AnchorPane>

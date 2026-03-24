@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.auth.RegisterController"
+            prefWidth="520" prefHeight="720"
+            style="-fx-background-color: #f5f6fa;">
+
+    <VBox alignment="TOP_CENTER" spacing="18"
+          AnchorPane.topAnchor="20"
+          AnchorPane.leftAnchor="20"
+          AnchorPane.rightAnchor="20">
+
+        <!-- TITRE -->
+        <Label text="Créer un Compte"
+               style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+
+        <Label fx:id="lblRole"
+               style="-fx-font-size: 15px; -fx-text-fill: #7f8c8d;" />
+
+        <Label fx:id="errorLabel"
+               style="-fx-text-fill: red;" />
+
+        <!-- FORMULAIRE -->
+        <VBox spacing="10" alignment="CENTER">
+
+            <!-- Identité -->
+            <TextField fx:id="inputNom" promptText="Nom"
+                       style="-fx-pref-width:260;" />
+            <TextField fx:id="inputPrenom" promptText="Prénom"
+                       style="-fx-pref-width:260;" />
+            <TextField fx:id="inputEmail" promptText="Email"
+                       style="-fx-pref-width:260;" />
+            <PasswordField fx:id="inputPassword" promptText="Mot de passe"
+                           style="-fx-pref-width:260;" />
+
+            <!-- Etudiant -->
+            <TextField fx:id="inputMatricule"
+                       promptText="Matricule"
+                       visible="false" managed="false"
+                       style="-fx-pref-width:260;" />
+
+            <ComboBox fx:id="cbNiveau" promptText="Niveau"
+                      visible="false" managed="false"
+                      style="-fx-pref-width:260;" />
+
+            <ComboBox fx:id="cbFiliere" promptText="Filière"
+                      visible="false" managed="false"
+                      style="-fx-pref-width:260;" />
+
+            <!-- Enseignant simple -->
+            <ComboBox fx:id="cbGrade" promptText="Grade"
+                      visible="false" managed="false"
+                      style="-fx-pref-width:260;" />
+
+            <ComboBox fx:id="cbSpecialite" promptText="Spécialité"
+                      visible="false" managed="false"
+                      style="-fx-pref-width:260;" />
+
+            <!-- Niveaux enseignés -->
+            <Label fx:id="lblNiv" text="Niveaux enseignés"
+                   visible="false" managed="false"
+                   style="-fx-font-weight:bold; -fx-text-fill:#2c3e50;" />
+
+            <FlowPane fx:id="boxNiveaux"
+                      hgap="12" vgap="6"
+                      visible="false" managed="false"
+                      style="-fx-padding:10; -fx-background-color:#ecf0f1; -fx-background-radius:8;" />
+
+            <!-- Filières enseignées -->
+            <Label fx:id="lblFil" text="Filières enseignées"
+                   visible="false" managed="false"
+                   style="-fx-font-weight:bold; -fx-text-fill:#2c3e50;" />
+
+            <FlowPane fx:id="boxFilieres"
+                      hgap="12" vgap="6"
+                      visible="false" managed="false"
+                      style="-fx-padding:10; -fx-background-color:#ecf0f1; -fx-background-radius:8;" />
+
+        </VBox>
+
+        <!-- Boutons -->
+        <Button fx:id="btnRegister"
+                text="Créer mon compte"
+                style="-fx-background-color:#27ae60; -fx-text-fill:white; -fx-padding:10 26; -fx-background-radius:6;" />
+
+        <Button fx:id="btnLogin"
+                text="Déjà un compte ? Connexion"
+                style="-fx-background-color:transparent; -fx-text-fill:#2980b9;" />
+
+    </VBox>
+
+</AnchorPane>

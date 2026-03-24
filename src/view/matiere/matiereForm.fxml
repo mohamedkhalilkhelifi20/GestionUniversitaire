@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.matiere.MatiereFormController"
+            prefWidth="480" prefHeight="520">
+
+    <VBox alignment="CENTER" spacing="12"
+          AnchorPane.topAnchor="20"
+          AnchorPane.leftAnchor="20"
+          AnchorPane.rightAnchor="20">
+
+        <Label text="Créer / Modifier Matière"
+               style="-fx-font-size:22px; -fx-font-weight:bold; -fx-text-fill:#2c3e50;" />
+
+        <Label fx:id="errorLabel" style="-fx-text-fill:red;" />
+
+        <TextField fx:id="inputNom"
+                   promptText="Nom de la matière"
+                   style="-fx-pref-width:250;" />
+
+        <ComboBox fx:id="cbMode" promptText="Mode Projet" style="-fx-pref-width:350;"/>
+        <ComboBox fx:id="cbType" promptText="Type Projet" style="-fx-pref-width:350;"/>
+        <ComboBox fx:id="cbEval" promptText="Évaluation" style="-fx-pref-width:350;"/>
+
+        <ComboBox fx:id="cbNiveau" promptText="Niveau" style="-fx-pref-width:350;"/>
+        <ComboBox fx:id="cbFiliere" promptText="Filière" style="-fx-pref-width:350;"/>
+
+        <HBox spacing="15" alignment="CENTER">
+            <Button fx:id="btnSave"
+                    text="Enregistrer"
+                    style="-fx-background-color:#27ae60; -fx-text-fill:white; -fx-padding:8 20;"/>
+
+            <Button fx:id="btnCancel"
+                    text="Annuler"
+                    style="-fx-background-color:#c0392b; -fx-text-fill:white; -fx-padding:8 20;"/>
+        </HBox>
+
+    </VBox>
+</AnchorPane>

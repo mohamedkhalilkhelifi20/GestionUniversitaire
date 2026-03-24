@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.image.Image?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.matiere.MatiereListController"
+            stylesheets="/resources/css/matiere.css"
+            prefWidth="1000" prefHeight="600">
+
+    <top>
+        <VBox spacing="10" styleClass="header-container">
+            <Label text="Gestion des Matières" styleClass="header-title"/>
+
+            <HBox spacing="15" alignment="CENTER_LEFT" styleClass="filter-bar">
+
+                <Label text="Filtres :" style="-fx-font-weight:bold; -fx-text-fill: #444;" />
+                <ComboBox fx:id="cbFilterNiveau" promptText="Niveau" styleClass="filter-combo"/>
+                <ComboBox fx:id="cbFilterFiliere" promptText="Filière" styleClass="filter-combo"/>
+
+                <Pane HBox.hgrow="ALWAYS"/>
+
+                <Button fx:id="btnAdd" styleClass="btn-primary" text="Ajouter une matière"/>
+
+            </HBox>
+        </VBox>
+    </top>
+
+
+    <center>
+        <TableView fx:id="tableMatiere" styleClass="data-table">
+            <columns>
+                <TableColumn fx:id="colNom" text="Matière" prefWidth="160"/>
+                <TableColumn fx:id="colEns" text="Enseignant" prefWidth="150"/>
+                <TableColumn fx:id="colNiveau" text="Niveau" prefWidth="80"/>
+                <TableColumn fx:id="colFiliere" text="Filière" prefWidth="120"/>
+                <TableColumn fx:id="colMode" text="Mode Projet" prefWidth="120"/>
+                <TableColumn fx:id="colType" text="Type Projet" prefWidth="120"/>
+                <TableColumn fx:id="colEval" text="Évaluation" prefWidth="150"/>
+
+                <TableColumn fx:id="colEdit" text="" prefWidth="40" minWidth="40" maxWidth="40" styleClass="center-align-column"/>
+                <TableColumn fx:id="colDelete" text="" prefWidth="40" minWidth="40" maxWidth="40" styleClass="center-align-column"/>
+
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+            </columnResizePolicy>
+        </TableView>
+    </center>
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+</BorderPane>

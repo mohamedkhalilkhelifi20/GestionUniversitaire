@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.auth.LoginController"
+            style="-fx-background-color:#f5f6fa;"
+            prefWidth="450" prefHeight="380">
+
+    <VBox alignment="CENTER" spacing="15" layoutX="100" layoutY="30">
+
+        <Label text="Connexion"
+               style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+
+        <Label fx:id="errorLabel" style="-fx-text-fill: red;" />
+
+        <TextField fx:id="inputEmail" promptText="Email" style="-fx-pref-width:260"/>
+        <PasswordField fx:id="inputPassword" promptText="Mot de passe" style="-fx-pref-width:260"/>
+
+        <Button fx:id="btnLogin"
+                text="Se connecter"
+                style="-fx-background-color:#2980b9; -fx-text-fill:white; -fx-padding:10 25" />
+
+        <Button fx:id="btnRegister"
+                text="Créer un compte"
+                style="-fx-background-color:transparent; -fx-text-fill:#3498db;"/>
+
+    </VBox>
+
+</AnchorPane>
